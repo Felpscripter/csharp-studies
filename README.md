@@ -6,4 +6,4 @@ I decided to create this repository while practicing a bit of C# for private col
 
 I had a good experience developing a healthcare project with it. (By the time you read this, I may already have a public version.)
 
-Even with all the practicality of having AIs to help you these days, coding letter by letter manually in C# was one of the best experiences of the year. Thank you, Microsoft :joy:
+Even with AI making everything so practical these days, writing C# code by hand, letter by letter, was one of the best experiences of my year. Thank you, Microsoft :joy:
